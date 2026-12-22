@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <title>Excellent Restaurant - Login Page</title>
+  <link rel="stylesheet" href="style.css"> 
+</head>
+
+<body>
+<header>
+  <div class="logo-box">
+    <img src="logo.avif" alt="Excellent Restaurant logo" width="60">
+    <h2>Excellent Restaurant</h2>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#">Menu</a>
+  </nav>
+</header>
+ <main>
+  <div class="login-box">
+    <h2>Login</h2>
+
+    <form onsubmit="checkLogin(event)">
+      <label>Email</label>
+      <input type="email" id="email" placeholder="Enter your email">
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter your password">
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+<p><a href="#">Forgot password?</a></p>
+<p><a href="index.html">Back to Home</a></p>
+  </div>
+</main>
+
+  <footer>
+    <p>khobar- King Fahad Road | Open: 12 PM - 11 PM | Phone: 0110000000</p>
+<a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/" target="_blank">Accessibility</a>
+    <p><a href="https://www.instagram.com/" target="_blank">Social Media</a></p>
+  </footer>
+
+  <script>
+
+    function checkLogin(event) {
+      event.preventDefault();
+      var email = document.getElementById("email").value;
+      var password = document.getElementById("password").value;
+
+      if (email == "" || password == "") {
+        alert("Please enter your email and password");
+
+      } else {
+        alert("Login successful");
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+body {
+  font-family: Castellar, sans-serif;
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+header {
+  background-color: #8b1e1e;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #ffe8d6;
+}
+
+.btn {
+  background-color: #8b1e1e;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px 30px 60px;
+}
+
+.card {
+  background-color: #800020;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 25px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.login-box {
+  background-color: white;
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+header h2 {
+    font-family:ALgerian, serif;
+}
+
+.menu {
+  width: 60%;
+  margin: 0 auto 30px;
+  border-collapse: collapse;
+  background-color: white;
+  }
+
+.menu th, .menu td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.menu th {
+  background-color: #8b1e1e;
+  color: white;
+}
+
+footer a:link {
+  color: rgb(252, 253, 252);
+  text-decoration: none;
+}
+
+footer a:visited {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: rgb(173, 137, 70);
+  text-decoration: underline;
+}
+
+.menu img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.menu td:first-child {
+  width: 110px;
+}
+
+.menu td {
+  vertical-align: middle;
+}
+
+.menu img {
+  width: 100px;
+  height: 80px;
+  object-fit: cover;
+  display: block;
+}
+
+.logo-box img {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  object-fit: cover;
+}
